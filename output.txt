@@ -1,0 +1,2 @@
+Sorted Ascending order: 10 20 30 40 
+Sorted Descending order: 40 30 20 10 
